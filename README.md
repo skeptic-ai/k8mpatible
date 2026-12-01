@@ -107,6 +107,10 @@ The YAML file includes:
 - Any incompatibilities that would occur after a Kubernetes upgrade
 - A summary section with statistics about the scan results
 
+## Updating Compatibility Data
+
+To refresh an existing tool, follow the [update-compatibility skill](.agents/skills/update-compatibility/SKILL.md). It shows how to translate the upstream matrix linked by each node's `docUrl` into tested version ranges.
+
 ## Adding New Tools
 
 To add support for a new tool, you need to create a YAML file in the `client/compatibility` directory. The file should define:
