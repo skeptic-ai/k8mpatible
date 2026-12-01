@@ -1,4 +1,5 @@
-# Reviewed 2026-10-20; latest released Prometheus Operator is v0.94.1.
+# Reviewed 2026-12-01; latest released Prometheus Operator is v0.95.2.
+# v0.95.2 CI: https://github.com/prometheus-operator/prometheus-operator/blob/v0.95.2/.github/env
 # Sources: https://prometheus-operator.dev/docs/getting-started/compatibility/
 # https://github.com/prometheus-operator/prometheus-operator/releases/tag/v0.94.1
 # CI ceilings: https://github.com/prometheus-operator/prometheus-operator/blob/v0.94.0/.github/env
@@ -23,6 +24,8 @@ nodes:
           app.kubernetes.io/name: prometheus-operator
         image: prometheus-operator
 edges:
+  # v0.95.2: minimum 1.25 and CI target 1.37 do not establish a support range.
+  # Leave this minor unknown until a release-specific matrix is available.
   # v0.94.0 CI: kindest/node:v1.37.0
   - source: prometheus-operator
     sourceVersion: "0.94"

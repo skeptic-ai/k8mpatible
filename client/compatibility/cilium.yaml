@@ -9,9 +9,9 @@ nodes:
           k8s-app: cilium
         image: cilium/cilium
 edges:
-  # Researched 2026-10-20: released, version-specific e2e matrices; latest v1.20.3.
+  # Researched 2026-12-01: released, version-specific e2e matrices; latest v1.20.5.
   # https://docs.cilium.io/en/stable/network/kubernetes/compatibility/
-  # https://github.com/cilium/cilium/releases/tag/v1.20.3
+  # https://github.com/cilium/cilium/releases/tag/v1.20.5
   # Kubernetes 1.35: Cilium 1.19-1.20; 1.36: 1.20 only.
   # No published 1.35/1.36 evidence for earlier minors; do not extrapolate.
   # Unlisted versions are unknown, not incompatible; CRD schema versions are not Kubernetes support.

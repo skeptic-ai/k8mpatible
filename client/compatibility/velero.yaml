@@ -1,4 +1,5 @@
-# Reviewed 2026-10-20; latest stable release is v1.18.4 (no released 1.19 minor).
+# Reviewed 2026-12-01; latest stable release is v1.19.0.
+# v1.19.0 matrix: https://github.com/velero-io/velero/blob/v1.19.0/README.md#velero-compatibility-matrix
 # Sources: https://github.com/velero-io/velero#velero-compatibility-matrix
 # https://github.com/velero-io/velero/releases/tag/v1.18.4
 # Historical tests: https://github.com/velero-io/velero/blob/v1.13.0/README.md#velero-compatibility-matrix
@@ -9,7 +10,7 @@
 # recommends testing combinations outside the listed coverage. Do not infer a
 # finite support maximum or future-version validation from the word "latest".
 # Kubernetes 1.35: tested at 1.35.0 with Velero 1.18; retained as <1.36.0.
-# Kubernetes 1.36: no explicit tested row in current official matrix; not added.
+# Kubernetes 1.36 and 1.37: tested for Velero 1.19 only in the latest matrix.
 # Older rows are retained, not retroactively extended to 1.35/1.36.
 # Patch-specific test results are projected to minors, as required by this graph.
 nodes:
@@ -23,6 +24,12 @@ nodes:
           app.kubernetes.io/name: velero
         image: velero/velero
 edges:
+  # Expected compatibility 1.18 to latest (1.37 at review); tested 1.36.5 and 1.37.1.
+  - source: velero
+    sourceVersion: "1.19"
+    destination: Kubernetes
+    versionRange: ">=1.18.0, <1.38.0"
+    compatible: true
   # Velero 1.18 tested: 1.33.7, 1.34.1, and 1.35.0
   - source: velero
     sourceVersion: "1.18"

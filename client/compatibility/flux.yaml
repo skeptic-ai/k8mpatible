@@ -1,9 +1,10 @@
-# Researched 2026-10-20: latest stable Flux distribution v2.9.6.
+# Researched 2026-12-01: latest stable Flux distribution v2.10.1.
+# v2.10.0 compatibility: https://github.com/fluxcd/flux2/releases/tag/v2.10.0
 # The former "supports all k8s versions" placeholder was not a support policy.
 # https://fluxcd.io/flux/installation/#prerequisites (no docUrl existed before).
 # Each range comes from that minor's official v2.<minor>.0 release notes:
 # https://github.com/fluxcd/flux2/releases (Kubernetes compatibility section).
-# Kubernetes 1.35: 2.8/2.9; 1.36: 2.9. Older minors do not document either.
+# Kubernetes 1.35: 2.8/2.9/2.10; 1.36: 2.9/2.10 (2.10 has patch minima).
 # Flux distribution versions are NOT controller image versions (e.g. source-controller 1.x).
 # No Kubernetes discovery resource is invented: this node is metadata-only, as
 # the old placeholder had none. Automatic bundle-version discovery remains absent.
@@ -16,6 +17,11 @@ nodes:
     docUrl: https://fluxcd.io/flux/installation/#prerequisites
     kubernetesResource: []
 edges:
+  - source: flux
+    sourceVersion: "2.10"
+    destination: Kubernetes
+    versionRange: ">=1.35.2, <1.36 || >=1.36.1, <1.38"
+    compatible: true
   - source: flux
     sourceVersion: "2.9"
     destination: Kubernetes

@@ -1,6 +1,6 @@
-# Research: 2026-10-20. Application/image minors, not Helm chart versions.
+# Research: 2026-12-01. Application/image minors, not Helm chart versions.
 # Source: https://kubernetes-sigs.github.io/aws-load-balancer-controller/latest/deploy/installation/#supported-kubernetes-versions
-# Releases: https://github.com/kubernetes-sigs/aws-load-balancer-controller/releases/tag/v3.6.0
+# Releases: https://github.com/kubernetes-sigs/aws-load-balancer-controller/releases/tag/v3.7.1
 # v2.0-v2.3 have documented 1.21 ceilings; <1.22 includes 1.21 patch releases.
 # v2.4 requires 1.19+; v2.5+ requires 1.22+. Open ranges encode minimum-only
 # upstream policy, NOT a tested-version matrix. Kubernetes 1.35 and 1.36 meet

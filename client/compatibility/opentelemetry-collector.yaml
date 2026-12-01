@@ -1,15 +1,16 @@
-# Reviewed 2026-10-20 against the released OpenTelemetry Operator v0.161.0.
+# Reviewed 2026-12-01 against the released OpenTelemetry Operator v0.164.0.
+# Latest matrix: https://github.com/open-telemetry/opentelemetry-operator/blob/v0.164.0/docs/getting-started/compatibility.md
 # Source: https://github.com/open-telemetry/opentelemetry-operator/blob/v0.161.0/docs/getting-started/compatibility.md
 # Historical rows 0.122-0.129: https://github.com/open-telemetry/opentelemetry-operator/blob/v0.151.0/docs/compatibility.md
 # Release: https://github.com/open-telemetry/opentelemetry-operator/releases/tag/v0.161.0
 # Discovery: https://github.com/open-telemetry/opentelemetry-operator/releases/download/v0.161.0/opentelemetry-operator.yaml
 # Preserve Collector runtime discovery separately; Operator compatibility belongs
 # only to the distinct opentelemetry-operator node, not arbitrary Collector images.
-# Collector contrib latest: v0.163.0. Its Kubernetes 1.35/1.36 matrix is unknown.
+# Collector contrib latest: v0.166.0. Its Kubernetes matrix is unknown.
 # https://opentelemetry.io/docs/collector/
-# Kubernetes 1.35: explicitly supported by Operator 0.142-0.161.
-# Kubernetes 1.36: explicitly supported by Operator 0.157-0.161 only.
-# 0.160-0.161 explicitly include 1.37; do not extend earlier rows to 1.36.
+# Kubernetes 1.35: explicitly supported by Operator 0.142-0.164.
+# Kubernetes 1.36: explicitly supported by Operator 0.157-0.164.
+# 0.160-0.164 explicitly include 1.37; do not extend earlier rows to 1.36.
 # Gaps 0.128/0.130/0.133 have no released Operator minor; 0.133 is N/A in matrix.
 # Prometheus-Operator column is a bundled Go/CRD package version, NOT a
 # minimum installed operator dependency; the former >= dependency edges were false.
@@ -34,6 +35,21 @@ nodes:
         image: open-telemetry/opentelemetry-operator/opentelemetry-operator
 edges:
   # Supported Kubernetes minor intervals from the Operator matrix.
+  - source: opentelemetry-operator
+    sourceVersion: "0.164"
+    destination: Kubernetes
+    versionRange: ">=1.25.0, <1.38.0"
+    compatible: true
+  - source: opentelemetry-operator
+    sourceVersion: "0.163"
+    destination: Kubernetes
+    versionRange: ">=1.25.0, <1.38.0"
+    compatible: true
+  - source: opentelemetry-operator
+    sourceVersion: "0.162"
+    destination: Kubernetes
+    versionRange: ">=1.25.0, <1.38.0"
+    compatible: true
   - source: opentelemetry-operator
     sourceVersion: "0.161"
     destination: Kubernetes
@@ -222,6 +238,21 @@ edges:
 
   # Matrix v1 means cert-manager major 1, not all future major versions.
   # Needed by the default webhook installation / relevant operator features.
+  - source: opentelemetry-operator
+    sourceVersion: "0.164"
+    destination: cert-manager
+    versionRange: ">=1.0.0, <2.0.0"
+    compatible: true
+  - source: opentelemetry-operator
+    sourceVersion: "0.163"
+    destination: cert-manager
+    versionRange: ">=1.0.0, <2.0.0"
+    compatible: true
+  - source: opentelemetry-operator
+    sourceVersion: "0.162"
+    destination: cert-manager
+    versionRange: ">=1.0.0, <2.0.0"
+    compatible: true
   - source: opentelemetry-operator
     sourceVersion: "0.161"
     destination: cert-manager

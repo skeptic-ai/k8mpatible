@@ -9,7 +9,8 @@ nodes:
           app: keda-operator
         image: keda-operator
 edges:
-  # Researched 2026-10-20: published tested-version matrix, not inferred N-2; latest v2.21.0.
+  # Published tested-version matrix, not inferred N-2; latest v2.21.1.
+  # https://github.com/kedacore/keda/releases/tag/v2.21.1
   # https://keda.sh/docs/2.21/operate/cluster/#kubernetes-compatibility
   # https://github.com/kedacore/keda/releases/tag/v2.21.0
   # Kubernetes 1.35: KEDA 2.20-2.21; 1.36: 2.21 only.

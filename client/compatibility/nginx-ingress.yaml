@@ -12,8 +12,14 @@ edges:
   # Reviewed 2026-10-20 against F5's tested-version matrix (not ingress-nginx).
   # https://docs.nginx.com/nginx-ingress-controller/technical-specifications/
   # https://docs.nginx.com/nginx-ingress-controller/changelog/
-  # Kubernetes 1.35: NIC 5.3+; Kubernetes 1.36: NIC 5.5+.
+  # Kubernetes 1.35: NIC 5.3+; 1.36: NIC 5.5+; 1.37: NIC 5.6+.
   # Minor-version edges describe the latest patch in each release line.
+  # 5.8.1 tested on Kubernetes 1.30-1.37.
+  - source: nginx-ingress-controller
+    sourceVersion: "5.8"
+    destination: Kubernetes
+    versionRange: ">=1.30, <1.38"
+    compatible: true
   - source: nginx-ingress-controller
     sourceVersion: "5.7"
     destination: Kubernetes
