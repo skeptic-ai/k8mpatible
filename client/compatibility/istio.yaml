@@ -10,13 +10,18 @@ nodes:
         image: istio/pilot
 
 edges:
-  # Researched 2026-10-20: Supported Kubernetes Versions column only; latest 1.31.2.
+  # Researched 2026-12-01: Supported Kubernetes Versions column only; latest 1.32.0.
   # https://istio.io/latest/docs/releases/supported-releases/#support-status-of-istio-releases
-  # https://github.com/istio/istio/releases/tag/1.31.2
-  # Kubernetes 1.35: Istio 1.29-1.31; 1.36: 1.30-1.31.
+  # https://github.com/istio/istio/releases/tag/1.32.0
+  # Kubernetes 1.35: Istio 1.29-1.32; 1.36: 1.30-1.32.
   # No published 1.35/1.36 support for earlier minors; tested-but-unsupported is not included.
   # Exclude master/development. The released 1.31 row explicitly also lists Kubernetes 1.37.
   # Historical/EOL compatibility is retained; inclusive maxima cover all patches.
+  - source: Istio
+    sourceVersion: "1.32"
+    destination: Kubernetes
+    versionRange: ">=1.33, <1.38"
+    compatible: true
   - source: Istio
     sourceVersion: "1.31"
     destination: Kubernetes

@@ -1,8 +1,9 @@
-# Research refreshed 2026-10-20; latest runtime release: 2.22.0 (v1 ends at 1.76).
+# Latest runtime release: 2.23.0 (v1 ends at 1.76).
+# https://github.com/jaegertracing/jaeger/releases/tag/v2.23.0
 # https://github.com/jaegertracing/jaeger/releases/tag/v2.22.0
 # Released v2 minors: 2.0, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9,
 # 2.10, 2.11, 2.12, 2.13, 2.14, 2.15, 2.16, 2.17, 2.18, 2.19, 2.20,
-# 2.21, 2.22. The changelog pairs early v2 releases with v1 release numbers.
+# 2.21, 2.22, 2.23. The changelog pairs early v2 releases with v1 release numbers.
 # https://github.com/jaegertracing/jaeger/blob/v2.22.0/CHANGELOG.md
 # The discovered jaegertracing/jaeger image is the v2 runtime, not the operator.
 # https://www.jaegertracing.io/docs/2.22/deployment/

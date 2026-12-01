@@ -10,9 +10,9 @@ nodes:
           app.kubernetes.io/component: controller
         image: cert-manager-controller
 edges:
-  # Researched 2026-10-20: official current and old-release matrices; latest release v1.21.2.
+  # Researched 2026-12-01: official current and old-release matrices; latest release v1.21.3.
   # https://cert-manager.io/docs/releases/#currently-supported-releases
-  # https://github.com/cert-manager/cert-manager/releases/tag/v1.21.2
+  # https://github.com/cert-manager/cert-manager/releases/tag/v1.21.3
   # Kubernetes 1.35: cert-manager 1.19-1.21; 1.36: 1.21 only.
   # No published 1.35/1.36 evidence for older minors; unknown is not incompatible.
   # 1.22 is upcoming, not released. Historical/EOL compatibility is retained.
